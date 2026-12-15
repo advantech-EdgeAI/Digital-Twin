@@ -1,0 +1,12 @@
+[submodule "examples/AMR-Compact"]
+	path = examples/AMR-Compact
+	url = git@github.com:advantech-EdgeAI/AMR-Compact.git
+[submodule "examples/Agent-SO101-ARM"]
+	path = examples/Agent-SO101-ARM
+	url = git@github.com:advantech-EdgeAI/Agent-SO101-ARM.git
+[submodule "examples/EtherCAT-ARM"]
+	path = examples/EtherCAT-ARM
+	url = git@github.com:advantech-EdgeAI/EtherCAT-ARM.git
+[submodule "examples/MMR-Concept"]
+	path = examples/MMR-Concept
+	url = git@github.com:advantech-EdgeAI/MMR-Concept.git
