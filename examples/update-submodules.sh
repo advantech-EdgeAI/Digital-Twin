@@ -19,7 +19,7 @@ CHANGES=()
 for sub in "${SUBMODULES[@]}"; do
   full_path="$PARENT_DIR/$sub"
 
-  gitdir="%(cd "$full_path" && git rev-parse --git-dir 2>/dev/null)" || true
+  gitdir="$(cd "$full_path" && git rev-parse --git-dir 2>/dev/null)" || true
   if [[ -z "$gitdir" ]]; then
     echo "SKIPPED $sub — not initialized"
     continue
